@@ -30,7 +30,7 @@ pluginManagement {
          * To fix `Plugin request for plugin already on the classpath must not include a version`
          * when executing `./gradlew build` from the app including this SDK.
          */
-        id 'de.undercouch.download' version '4.1.1'
+        id 'de.undercouch.download' version '4.1.2'
     }
 
     repositories {
