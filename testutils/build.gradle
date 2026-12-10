@@ -23,7 +23,7 @@
  */
 plugins {
     id 'com.android.library'
-    id 'com.google.devtools.ksp' version '2.3.12' // Keep in sync with the root `build.gradle`
+    id 'com.google.devtools.ksp' version '2.3.15' // Keep in sync with the root `build.gradle`
     id 'androidx.room'
 }
 

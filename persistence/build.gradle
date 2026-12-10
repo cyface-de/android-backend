@@ -30,7 +30,7 @@ plugins {
     // Don't move to root `build.gradle` as this forces SDK and camera_service to define this, too.
     // Keep version in sync with other modules!
     id 'de.cyface.android-publish' version '2.0.0'
-    id 'com.google.devtools.ksp' version '2.3.12' // Keep in sync with the root `build.gradle`
+    id 'com.google.devtools.ksp' version '2.3.15' // Keep in sync with the root `build.gradle`
     id 'androidx.room'
 }
 
