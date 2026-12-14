@@ -46,7 +46,7 @@ jobs:
       # See https://github.com/ReactiveCircus/android-emulator-runner/issues/324#issuecomment-1998737488
       - name: Delete unnecessary tools 🔧
         # Third-party actions are pinned to a commit SHA: a tag or branch of a third-party action can change
-        uses: jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be # v1.3.1
+        uses: jlumbroso/free-disk-space@ceedf095f4ec1a097402bc6bd80831f2e1a6fde6 # v2.0.0
         with:
           android: false # Keep Don't remove Android tools
           tool-cache: true # Remove image tool cache - rm -rf "$AGENT_TOOLSDIRECTORY"
